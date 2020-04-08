@@ -6,4 +6,4 @@ http://www.imdb.com/title/tt0091203/
 
 A catchphrase used throughout the film is, "There can be only one". Since this gem ensures that "only one" instance of a program is running, I chose to name it after the movie.
 
-It's an excellent movie, btw. It's a shame they never made a sequel.
+It's an excellent movie, btw. Shame they never made a sequel.
